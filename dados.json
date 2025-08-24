@@ -1,0 +1,20 @@
+{
+    "name": "metallica",
+    "album": "Ride the Lightning",
+    "style": "Thrash Metal",
+    "price": "R$399,90",
+    "image": "<img src='img/Ride_the_Lightning.jpg' width='200px'>",
+
+    "name2": "Ozzy Osbourne",
+    "album2": "No More Tears",
+    "style2": "Metal",
+    "price2": "R$499,90",
+    "image2": "<img src='img/NoMoreTears.jpg' width='200px'>",
+
+    "name3": "Black Sabbath",
+    "album3": "Paranoid",
+    "style3": "Metal",
+    "price3": "R$699,90",
+    "image3": "<img src='img/Paranoid.jpg' width='200px'>"
+}
+
